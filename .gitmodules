@@ -1,0 +1,36 @@
+[submodule "B0001-t-shirt-cannon"]
+	path = B0001_T-Shirt_Cannon
+	url = https://github.com/MichealElrodMocek/B0001-t-shirt-cannon.git
+	branch = main
+[submodule "B0002-magellan-isa"]
+	path = B0002_Magellan_ISA
+	url = https://github.com/MichealElrodMocek/B0002-magellan-isa.git
+	branch = main
+[submodule "B0003-blackjack-robot"]
+	path = B0003_Black_Jack_Dealer_Robot
+	url = https://github.com/MichealElrodMocek/B0003-blackjack-robot.git
+	branch = main
+[submodule "B0004-connect-four-robot"]
+	path = B0004_Connect_Four_Robot
+	url = https://github.com/MichealElrodMocek/B0004-connect-four-robot.git
+	branch = main
+[submodule "B0005-pcb-mill"]
+	path = B0005_Printed_Circuit_Board_Mill
+	url = https://github.com/MichealElrodMocek/B0005-pcb-mill.git
+	branch = main
+[submodule "B0006-christmas-houses"]
+	path = B0006_The_Christmas_Houses
+	url = https://github.com/MichealElrodMocek/B0006-christmas-houses.git
+	branch = main
+[submodule "B0008-autopath"]
+	path = B0008_Autopath
+	url = https://github.com/MichealElrodMocek/B0008-autopath.git
+	branch = main
+[submodule "B0009-verdant-works"]
+	path = B0009_Verdant_Works
+	url = https://github.com/MichealElrodMocek/B0009-verdant-works.git
+	branch = main
+[submodule "B0011-dist-fuse-calculator"]
+	path = B0011_Distribution_Fuse_Calculator
+	url = https://github.com/MichealElrodMocek/B0011-dist-fuse-calculator.git
+	branch = main
