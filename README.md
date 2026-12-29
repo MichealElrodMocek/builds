@@ -44,7 +44,7 @@ git clone --recurse-submodules https://github.com/MichealElrodMocek/builds.git
 | [B0004](#b0004--connect-four-robot) | [Connect Four Robot](https://github.com/MichealElrodMocek/B0004-connect-four-robot) | Gantry robot with vision + minimax solver | MATLAB, SketchUp | 67 |
 | [B0005](#b0005--printed-circuit-board-mill) | [Printed Circuit Board Mill](https://github.com/MichealElrodMocek/B0005-pcb-mill) | Benchtop PCB milling machine + plating research | SketchUp, Carbide Create | 14 |
 | [B0006](#b0006--the-christmas-houses) | [The Christmas Houses](https://github.com/MichealElrodMocek/B0006-christmas-houses) | Animated Christmas display: SPWM inverter, servo, lights | Arduino AVR | 4 |
-| B0008 | [Autopath](https://github.com/MichealElrodMocek/B0008-autopath) | Turns an STL into 2.5D roughing toolpaths for 3-axis CNC milling | Python | 20 |
+| B0008 | [Automatic Toolpath Generator](https://github.com/MichealElrodMocek/B0008-automatic-toolpath-generator) | Turns an STL into 2.5D roughing toolpaths for 3-axis CNC milling | Python | 20 |
 | B0009 | [Verdant Works](https://github.com/MichealElrodMocek/B0009-verdant-works) | Cozy colony-builder game with steam and power systems | HTML, JavaScript | 1 |
 | B0011 | [Distribution Fuse Calculator](https://github.com/MichealElrodMocek/B0011-dist-fuse-calculator) | Sizes and places fuses on a medium-voltage feeder | Python | 35 |
 
@@ -89,7 +89,7 @@ player positions on a felt table — then plays out the hand under dealer rules.
 A gantry robot that plays Connect Four against a human. Fall 2024.
 
 - **Vision** — `BoardProcessing.m` grabs webcam frames, converts to HSV and thresholds orange vs. purple chips to read board state
-- **Solver** — a proper negamax + alpha-beta engine (`Position.m`, `Solver.m`, `MoveSorter.m`) using bitboard masks on a 5 × 4 board, plus a bundled reference minimax implementation (`connect4.m`)
+- **Solver** — a negamax + alpha-beta engine for a 5 × 4 board (`Position.m`, `Solver.m`, `MoveSorter.m`), based on Pascal Pons' [Connect 4 solver](https://github.com/PascalPons/connect4)
 - **UI** — nine MATLAB App Designer iterations (`GUI.mlapp` → `GUI_V21.mlapp`)
 - **Firmware** — four Arduino sketches, ending at `FinalNonCalibrated`
 - `Model/` — 40 printed parts: cartridge plates, belt clamps and tensioners, gantry holders, idler mounts, cable-chain fittings, camera holder foot, chip disk
@@ -172,8 +172,12 @@ Firmware for an animated Christmas display, four sketches deep:
 
 Many folders share a **July 2024** filesystem timestamp from a bulk migration, so modified
 dates are not reliable provenance. Where this index gives a date it comes from evidence
-inside the files themselves — G-code post headers, source-code comments, photo EXIF, or the
-filename itself (`Flower Box Christmas 2019`, `Mothers Day 2020`, `Austin's Desk_2020`).
+inside the files themselves, such as source-code comments or the filename.
+
+## ⚖️ License
+
+Each build carries its own license. All of them are GPL-3.0 except the Connect Four Robot,
+which is AGPL-3.0 because its solver is.
 
 ## ➕ Adding a Build
 

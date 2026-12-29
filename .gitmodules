@@ -22,9 +22,9 @@
 	path = B0006_The_Christmas_Houses
 	url = https://github.com/MichealElrodMocek/B0006-christmas-houses.git
 	branch = main
-[submodule "B0008-autopath"]
-	path = B0008_Autopath
-	url = https://github.com/MichealElrodMocek/B0008-autopath.git
+[submodule "B0008-automatic-toolpath-generator"]
+	path = B0008_Automatic_Toolpath_Generator
+	url = https://github.com/MichealElrodMocek/B0008-automatic-toolpath-generator.git
 	branch = main
 [submodule "B0009-verdant-works"]
 	path = B0009_Verdant_Works
